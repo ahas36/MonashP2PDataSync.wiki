@@ -13,4 +13,5 @@ Now by considering all the peers at least login once to the server and have the 
 * 5. Peer A generate a symmetric key, encrypt it with peer B public key, and send it to B.
 * 6. Peer B uses its private key to decrypt the symmetric key. This key will be used to establish a secure communication channel.
 
-The proposed security approach is depicted in figure 1.
+The proposed security approach is depicted in the following figure.
+![](https://github.com/ahas36/MonashP2PDataSync/blob/master/p2p_security.png)
